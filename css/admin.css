@@ -1,0 +1,79 @@
+/* Styling for Admin Login Page */
+.login-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 40px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* Styling for Admin Dashboard */
+.admin-section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.admin-section h3 {
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+/* Property list in dashboard */
+.property-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.property-item:last-child {
+    border-bottom: none;
+}
+
+.property-item img {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 20px;
+}
+
+.property-item-details {
+    flex-grow: 1;
+}
+
+.property-item-name {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.property-item-rent {
+    color: #555;
+    font-size: 14px;
+}
+
+.delete-property-btn {
+    background-color: #e44d26;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.delete-property-btn:hover {
+    background-color: #c33a1e;
+}

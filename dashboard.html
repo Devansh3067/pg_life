@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | PG Life</title>
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://use.fontawesome.com/releases/v5.11.2/css/all.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&display=swap" rel="stylesheet" />
+    <link href="css/common.css" rel="stylesheet" />
+    <link href="css/dashboard.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="header sticky-top">
+        <nav class="navbar navbar-expand-md navbar-light">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logo.png" />
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#my-navbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="my-navbar">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/logout">
+                            <i class="fas fa-sign-out-alt"></i> Logout
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div id="loading"></div>
+
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb py-2">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Dashboard</li>
+        </ol>
+    </nav>
+
+    <div class="my-profile page-container">
+        <h1>My Profile</h1>
+        <div class="row">
+            <div class="col-md-3 profile-img-container">
+                <i class="fas fa-user profile-img"></i>
+            </div>
+            <div class="col-md-9">
+                <div class="row no-gutters justify-content-between align-items-end">
+                    <div class="profile">
+                        <div class="name" id="profile-name"></div>
+                        <div class="email" id="profile-email"></div>
+                        <div class="phone" id="profile-phone"></div>
+                        <div class="college" id="profile-college"></div>
+                    </div>
+                    <div class="edit">
+                        <div class="edit-profile" data-toggle="modal" data-target="#edit-profile-modal">Edit Profile</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="my-interested-properties">
+        <div class="page-container" id="interested-properties-container">
+            <h1>My Interested Properties</h1>
+            </div>
+    </div>
+
+    <div class="modal fade" id="edit-profile-modal" tabindex="-1" role="dialog">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Edit Profile</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form id="edit-profile-form">
+                        <div class="form-group">
+                            <label for="edit-full-name">Full Name</label>
+                            <input type="text" class="form-control" id="edit-full-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-phone">Phone Number</label>
+                            <input type="text" class="form-control" id="edit-phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="edit-college-name">College Name</label>
+                            <input type="text" class="form-control" id="edit-college-name" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Save Changes</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="page-container footer-container">
+            <div class="footer-cities">
+                <div class="footer-city"><a href="property_list.html?city=Delhi">PG in Delhi</a></div>
+                <div class="footer-city"><a href="property_list.html?city=Mumbai">PG in Mumbai</a></div>
+                <div class="footer-city"><a href="property_list.html?city=Bangalore">PG in Bangalore</a></div>
+                <div class="footer-city"><a href="property_list.html?city=Hyderabad">PG in Hyderabad</a></div>
+            </div>
+            <div class="footer-copyright">© 2025 Copyright PG Life </div>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="js/jquery.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="js/dashboard.js"></script>
+   
+</body>
+
+</html>
